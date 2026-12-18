@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Data copied off an instrument - never commit
+device_data/
+backup/
+exported_scans/
+*.tdlink-part
+*.tdlink-old
+
+# OS clutter
+.DS_Store

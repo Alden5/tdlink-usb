@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tdlink"
+version = "0.1.0"
+description = "Cross-platform USB file access for the TruDefender FT/FTi (Windows CE ActiveSync), read-only by default"
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["windows-ce", "activesync", "rapi", "libusb", "trudefender"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: System :: Hardware",
+]
+dependencies = [
+    "pyusb>=1.2",
+    "libusb-package>=1.0.26",
+]
+
+[project.scripts]
+tdlink = "tdlink.cli:main"
+
+[tool.setuptools]
+packages = ["tdlink"]

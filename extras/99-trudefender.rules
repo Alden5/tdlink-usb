@@ -1,0 +1,3 @@
+# Linux udev rule: let logged-in users open the TruDefender's USB sync interface.
+# Install:  sudo cp 99-trudefender.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger
+SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="00ce", MODE="0660", GROUP="plugdev", TAG+="uaccess"
