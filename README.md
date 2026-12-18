@@ -1,4 +1,4 @@
-# tdlink: access a TruDefender FT/FTi over USB from any OS
+# tdlink: Cross-platform TruDefender FT/FTi USB tool
 
 `tdlink` connects to a Thermo Scientific TruDefender FT/FTi through its mini-USB
 port **without** Thermo's PC software, ActiveSync or Windows Mobile Device
